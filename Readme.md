@@ -16,6 +16,8 @@ O objetivo é entender os principais motivos dos cancelamentos e propor ações 
 
 - ipykernel
 
+- kaleido (necessário para exportar gráficos Plotly como PNG)
+
 ## O que o projeto faz
 
 - Lê a base de dados de clientes usando pandas.
