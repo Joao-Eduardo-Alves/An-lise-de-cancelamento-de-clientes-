@@ -8,13 +8,17 @@ O objetivo é entender os principais motivos dos cancelamentos e propor ações 
 
 - pandas
 
-- numpy
+- plotly
+
+Bibliotecas adicionais (garantem o funcionamento das bibliotecas principais ou recursos extras):
 
 - openpyxl
 
-- plotly
+- numpy
 
 - ipykernel
+
+- nbformat
 
 - kaleido (necessário para exportar gráficos Plotly como PNG)
 
